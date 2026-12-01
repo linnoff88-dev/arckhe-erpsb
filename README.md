@@ -528,7 +528,7 @@ O `vercel.json` ja inclui um cron job para processar lembretes WhatsApp diariame
 ## Estrutura de pastas
 
 ```
-ERPsb/
+arckhe-erpsb/
 â”œâ”€â”€ prisma/
 â”‚   â”œâ”€â”€ schema.prisma          # Schema do banco (22 modelos)
 â”‚   â””â”€â”€ seed.ts                # Seed com dados realistas de loja
