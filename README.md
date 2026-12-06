@@ -1,4 +1,4 @@
-[![arckhe-erpsb — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-erpsb/)
+[![arckhe-erpsb — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-erpsb/guia/)
 
 # ERPsb
 
